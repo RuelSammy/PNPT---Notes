@@ -1,0 +1,54 @@
+LLMNR Poisoning
+Link Local Multicast Name Resolution
+Used to identify hosts when DNS fails to do so.
+
+Use responder
+sudo responder -l tun0 -dwP
+
+Responder catches the login activity as a domain users is logging in and collects the username,domain and hash
+
+Hashcat is used to crack the hash
+
+SMB Relay
+Instead of cracking hashes gathered with Responder, we can instead relay those hashes to specific machines and potentially gain access.
+
+Requirements
+SMB signing must be disabled or not enforced on the target. 
+Check by
+nmap --script=smb2-security-mode.nse -p445 10.0.0.25/24 -Pn
+
+Relayed user credentials must be admin on machine for any real value
+
+Mitigation
+Enable smb signing on all devices
+Disable NTLM authentication on network
+Account tiering
+Local admin restriction
+
+AD Enumeration
+Kioptrix login
+john -TwoCow2
+Nmap
+nmap -T4 -p- -A ip address 
+
+-T4 - Speed
+-p- - All ports
+-A - Everything
+
+Discovery for http/s
+nikto -h http:// ip address
+burpsuite
+dirbuster
+
+Enumerating SMB
+139 netbios
+Using metasploit - msfconsole
+smbclient 
+smbclient -L( \\\\ip addr\\)
+
+Enumerating ssh
+Useful for banner grabbing
+
+
+Nessus
+

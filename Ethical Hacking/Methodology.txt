@@ -1,0 +1,63 @@
+Exploitation
+
+Reverse shell vs Bind shell
+In a reverse shell, a victim connects to a listening attacker.
+In a bind shells, a victim listens while an attacker sends a connection request.
+
+Staged vs Non-staged payloads
+A payload is what is run as an exploit(Windows,Linux,Python,Meterpreter)
+
+A non-staged sends exploit shellcode all at once. Usually larger in size and won't always work e.g windows/meterpreter_reverse_tcp
+
+A staged payload is sent in stages and can be less stable e.g windows/meterpreter/reverse_tcp
+
+Credential stuffing
+Injecting breached account credentials in hopes of account takeover.
+
+Password Spraying
+Attempting login using known usernames
+
+Information Gathering
+Passive Reconnaissance
+
+Physical vs Social
+Satellite images
+Drone Recon
+Building Layout
+
+Social
+Employees
+Pictures
+
+Web/Host
+Target validation - WHOIS,nslookup,dnsrecon
+Finding Subdomains - Google dorking, dig, Nmap, Sublist3r, Bluto, crt.sh
+Fingerprinting - Nmap, Wappalyzer, Whatweb, BuiltWith, Netcat
+Data Breaches - HaveIBeenPwned, Breach-Parse, WeLeakInfo
+
+Identifying A Target
+Used Bugcrowd
+
+Email Discovery(Email OSINT)
+hunter.io
+phonebook.cz
+clearbit connect
+emailhippo
+
+Gathering Breached Credentials with Breach-Parse
+Hunting breached credentials with dehashed
+
+Identifying hashes - hashes.org
+
+Hunting Subdomains
+Using sublist3r - terminal tool
+ctr.sh - website
+owasp amass
+
+Checking to see a subdomain is alive - tomnomnom http probe
+
+Identifying website technologies
+builtwith, Wappalyzer, whatweb(terminal)
+
+Info Gathering with burpsuite -> Intercepting traffic to find out technologies used
+

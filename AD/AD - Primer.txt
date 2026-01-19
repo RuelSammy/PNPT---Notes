@@ -1,0 +1,37 @@
+Phonebook for computers
+For Microsoft
+Information related to objects
+Authenticates using kerberos
+Available for Linux(LDAP)
+
+Components
+Physical
+1. Data store - Contains the database files and processes that store and manage directory information for users, services and applications.
+Consists of the ntds.dit file.
+2. Domain controllers - a server with the AD DS server role installed that has specifically been promoted to a domain controller.
+
+Logical components
+1. AD DS Schema
+Defines every type of object that can be stored in the directory. Enforces rules regarding object creation
+
+2. Domains
+Used to group and manage objects in an organisation.
+
+3. Tree
+A hierarchy of domains in AD DS
+
+4. Forest
+A collection of one or more domain trees.
+
+5. Organisational Unit
+AD containers that can contain users groups, computers, and other OUs
+
+6. Trust
+Provide a mechanism for users to gain access to resources in another domain.
+
+7. Directional - trust direction flows from trusting domain to the trusted domain.
+Transitive - relationship is extended beyond a two-domain trust to include other trusted domains.
+
+8. Objects
+User, InterOrgPerson, Contacts,Groups, Computers, Printers, Shared folders
+
